@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: url("./assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(3px);
+  z-index: 0;
+}
+.clock-space {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.clock {
+  width: auto;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  font-family: "Poppins", Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 8vw, 6rem);
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+.clock:hover {
+  transform: scale(1.05);
+}
